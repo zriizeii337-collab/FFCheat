@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="240dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#EE111111"
+    android:padding="16dp"
+    android:id="@+id/mainPanel">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ZVORRS PANEL"
+        android:textColor="#FF2A2A"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:paddingBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tvTimer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sisa Waktu: 24:00:00"
+        android:textColor="#00E5FF"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:paddingBottom="12dp"/>
+
+    <Switch
+        android:id="@+id/swAim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aim Assist"
+        android:textColor="#FFFFFF"
+        android:paddingBottom="8dp"/>
+
+    <Switch
+        android:id="@+id/swEsp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ESP Line"
+        android:textColor="#FFFFFF"
+        android:paddingBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnWa"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:text="Saluran WhatsApp"
+        android:textSize="12sp"
+        android:backgroundTint="#25D366"
+        android:textColor="#FFFFFF"/>
+</LinearLayout>

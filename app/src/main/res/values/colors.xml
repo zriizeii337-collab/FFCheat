@@ -1,0 +1,6 @@
+<resources>
+    <color name="bgDark">#0A0A0A</color>
+    <color name="neonRed">#FF2A2A</color>
+    <color name="neonBlue">#00E5FF</color>
+    <color name="textDark">#E0E0E0</color>
+</resources>
